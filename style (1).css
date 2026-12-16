@@ -1,0 +1,61 @@
+/*
+  Attack on Titan — The Nine Titans
+  Main styles: edit the variables below to change the theme.
+*/
+
+:root{color-scheme:dark;--ash:#170c0b;--blood:#641512;--deep:#2b100e;--bone:#f0e4d4;--dim:#cdb5a3;--bolt:#ffe7a0}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--ash);color:var(--bone);font:17px/1.5 'Alegreya Sans',Candara,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Grenze Gotisch','UnifrakturCook',Georgia,serif;line-height:1.02;margin:0;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(36px,5vw,52px)}p{margin:0;max-width:66ch}a{color:inherit}
+.band{padding:clamp(36px,5vw,72px) max(16px,calc((100vw - 1240px)/2),4vw)}
+:focus-visible{outline:3px solid var(--bolt);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ===============================
+   Next section styles
+   =============================== */
+
+.hero{position:relative;background:linear-gradient(#210b0b,#6d1813 62%,#b8452a);overflow:hidden;padding:0 max(16px,calc((100vw - 1240px)/2),4vw)}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.say{position:relative;z-index:2;width:74%;padding-top:clamp(28px,5vw,60px);max-width:640px}
+.say h1{font-size:clamp(42px,7vw,52px);margin-bottom:12px}.say p{font-size:18px}
+.sky{position:relative;display:grid;grid-template-columns:repeat(8,1fr) 1.5fr;gap:clamp(4px,1vw,14px);height:clamp(480px,62vw,620px);margin-top:-210px;align-items:end}
+.sky a{display:flex;flex-direction:column;justify-content:flex-end;height:100%;text-decoration:none;text-align:center;pointer-events:none}
+.sky b{font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap;pointer-events:auto}
+.sky i{display:block;pointer-events:auto;background:linear-gradient(100deg,#c9a78f 0 14%,#5d3a34 15% 62%,#2d1614 63%);clip-path:polygon(0 5%,22% 0,48% 3%,70% 1%,100% 6%,100% 100%,0 100%);transition:filter .2s}
+.sky a:hover i,.sky a:focus-visible i{filter:brightness(1.4)}
+.ground{position:relative;background:var(--ash);margin:0 -50vw;padding:0 50vw}
+.names{display:grid;grid-template-columns:repeat(8,1fr) 1.5fr;gap:clamp(4px,1vw,14px);padding:12px 0 8px;text-align:center;font-weight:700;font-size:16px;line-height:1.15}
+.scale{font-size:15px;color:var(--dim);padding:4px 0 20px;max-width:none}
+@media(max-width:940px){.bolt{opacity:.16}}
+@media(max-width:760px){.names span{writing-mode:vertical-rl;justify-self:center;text-align:left}.sky b{font-size:13px}.sky{margin-top:-130px}.say p{font-size:17px}}
+
+/* ===============================
+   Next section styles
+   =============================== */
+
+.rules{background:var(--bone);color:#26100d}.rules dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:26px 40px;margin:28px 0 0}
+.rules dt{font:700 29px/1.05 'Grenze Gotisch',Georgia,serif;color:#8d1c16;margin-bottom:6px}.rules dd{margin:0}
+
+/* ===============================
+   Next section styles
+   =============================== */
+
+.find{background:var(--blood)}.find label{display:block;font-weight:700;margin:18px 0 6px}
+.find input{width:100%;max-width:520px;height:50px;font:500 18px 'Alegreya Sans',sans-serif;padding:0 14px;background:var(--ash);color:var(--bone);border:2px solid var(--bone);border-radius:3px}
+#people{display:flex;flex-wrap:wrap;gap:8px 10px;margin-top:18px}#people button{min-height:44px;font:500 16px 'Alegreya Sans',sans-serif;padding:6px 14px;background:#7d211b;color:var(--bone);border:0;border-radius:3px;cursor:pointer}
+#people button:hover,#people button[aria-pressed=true]{background:var(--bolt);color:#26100d}#count{margin-top:14px;min-height:1.5em}
+.t{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px clamp(28px,5vw,72px)}.t:nth-child(even){background:var(--deep)}.t[hidden]{display:none}
+.t svg{display:block;width:min(210px,52vw);color:var(--bolt);margin-bottom:14px}.t .h{font:700 46px/1 'Grenze Gotisch',Georgia,serif;color:var(--bolt)}.t .h small{display:block;font:400 16px/1.35 'Alegreya Sans',sans-serif;color:var(--dim);margin-top:4px}
+.lead{font-size:20px;margin:10px 0 24px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px 40px}
+h3{font-size:27px;color:var(--bolt);margin-bottom:8px}.t ul,.t ol{margin:0;padding:0;list-style:none}.t li{padding:8px 0;border-top:1px solid #ffffff24}.t li b{display:block}
+.line{margin-top:26px}.line ol{display:flex;flex-wrap:wrap;gap:12px}.line li{flex:1 1 190px;border:0;background:var(--blood);padding:12px 16px;border-radius:3px;max-width:360px}.line li b{font-size:19px}.line li.on{background:var(--bolt);color:#26100d}
+@media(max-width:760px){.t{grid-template-columns:minmax(0,1fr)}.side{display:flex;gap:20px;align-items:center}.t svg{width:110px;flex:none;margin:0}}
+
+/* ===============================
+   Next section styles
+   =============================== */
+
+.end{background:#b8452a;color:#1c0a08}.end ol{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}.end li{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:6px 24px;border-top:2px solid #1c0a08;padding-top:12px}.end li b{font:700 27px/1.05 'Grenze Gotisch',Georgia,serif}
+@media(max-width:600px){.end li{grid-template-columns:minmax(0,1fr)}}footer{font-size:15px;color:var(--dim)}footer p+p{margin-top:8px}

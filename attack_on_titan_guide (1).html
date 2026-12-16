@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+
+<link rel="stylesheet" href="style.css">
+<title>The Nine Titans</title>
+<meta name="claude:search" content="A fan guide to the nine Titan powers in Attack on Titan: every named carrier, what each power does, its height and its limits. Visitors compare heights on a stone skyline, jump to a Titan, or search by carrier name or ability. Dark oxblood and ash design with blackletter titles and original stone and lightning artwork.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@500;700&display=swap">
+</head><body>
+
+<header class="hero">
+<svg viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
+<path d="M0 150Q240 90 470 170T900 120T1200 190V0H0Z" fill="#180808" opacity=".55"/><path d="M0 70Q300 130 620 60T1200 100V0H0Z" fill="#0d0505" opacity=".6"/>
+<path d="M0 520L180 440 330 500 520 410 700 490 910 420 1200 500V700H0Z" fill="#48130f" opacity=".7"/>
+<g class="bolt"><path d="M905 0L925 85 890 120 935 210 912 250 958 345 948 262 972 232 930 140 958 100 935 0Z" fill="#ffe7a0"/><path d="M932 205L850 270 862 300 800 372 848 292 835 268ZM955 102L1040 150 1030 178 1100 250 1048 172 1056 145Z" fill="#ffd27a"/></g>
+</svg>
+<div class="say"><h1>The Nine Titans</h1><p>One power, split nine ways and carried by people for almost 2,000 years. Here is each Attack on Titan shifter: who held it, what it does and how it can be beaten.</p><p style="margin-top:10px;color:var(--bolt);font-weight:700">Full spoilers, including the ending.</p></div>
+<nav class="sky" id="sky" aria-label="Titans by height"></nav>
+<div class="ground"><div class="names" id="names" aria-hidden="true"></div><p class="scale">Stones are drawn to scale by height in metres. Select one to read about that Titan.</p></div>
+</header>
+
+<section class="band rules"><h2>What every carrier lives with</h2><dl>
+<div><dt>13 years to live</dt><dd>No carrier outlives Ymir Fritz's reign. The count starts on the day they inherit.</dd></div>
+<div><dt>Passed on by being eaten</dt><dd>A mindless Titan that consumes a carrier's spinal fluid turns human again and takes the power.</dd></div>
+<div><dt>Never truly lost</dt><dd>If a carrier dies uneaten, the power reappears in a newborn Subject of Ymir.</dd></div>
+<div><dt>Injury plus intent</dt><dd>Changing form takes a wound and a clear purpose. Carriers also heal wounds and regrow limbs.</dd></div>
+<div><dt>The nape is the weak point</dt><dd>The human body normally sits in the back of the Titan's neck. Cut it out and the Titan falls.</dd></div>
+<div><dt>Inherited memory</dt><dd>Fragments of earlier carriers' lives can surface in whoever holds the power next.</dd></div>
+</dl></section>
+
+<section class="band find"><h2>Find a carrier</h2><label for="q">Search a name, Titan or ability</label><input id="q" type="search" autocomplete="off" placeholder="Try Eren, steam or hardening"><div id="people"></div><p id="count" role="status"></p></section>
+<main id="list"></main>
+
+<section class="band end"><h2>Three people held more than one</h2><ol>
+<li><b>Ymir Fritz</b><p>The first Titan held the whole power before it was divided. After her death it split, and in time became nine.</p></li>
+<li><b>Grisha Yeager</b><p>Took the Attack Titan from Eren Kruger, then the Founding Titan from Frieda Reiss. He gave both to his son.</p></li>
+<li><b>Eren Yeager</b><p>Attack and Founding from his father, then the War Hammer in Liberio. His death ends the Rumbling, and the power of the Titans leaves the world with it.</p></li></ol></section>
+<footer class="band"><p>An unofficial fan guide. Attack on Titan was created by Hajime Isayama. The artwork here is original and is not taken from the series.</p><p>Only named carriers are listed. Most powers also had earlier holders the story never names.</p><p><a href="#sky">Back to the skyline</a></p></footer>
+
+<script>{
+const T=[
+["cart","Cart",4,"","Built for endurance, not duels. It keeps an army moving.",[["Long transformation","Can stay in Titan form for months at a time."],["Four-legged speed","Quick and agile over distance."],["Living gun platform","Carries cargo, armour and crewed machine guns."],["Clear speech","Its carrier can talk while transformed."]],["Weak in close combat without its equipment","Long stretches on all fours make walking upright feel strange afterwards"],[["Pieck Finger","Marley's Warrior and sharpest tactician"]],'<path d="M15 55H85V30H15ZM15 42H85M38 30V55M62 30V55"/><circle cx="30" cy="70" r="11"/><circle cx="70" cy="70" r="11"/>'],
+["jaw","Jaw",5,"","The smallest fighter of the nine, and one of the fastest.",[["Crushing bite","Breaks through hardened Titan flesh, even War Hammer crystal."],["Claws","Tears at enemies and grips walls and trees."],["Great speed","Small size makes it hard to hit."],["Flight","Only Falco's winged form, linked to Zeke's spinal fluid."]],["Little reach or mass against larger Titans","Its form and strength vary a lot between carriers"],[["Marcel Galliard","Eaten on the way to Paradis"],["Ymir","Ate Marcel while a mindless Titan"],["Porco Galliard","Marcel's younger brother"],["Falco Grice","Inherited after Porco gave himself up"]],'<path d="M12 22L26 50 38 22 50 50 62 22 74 50 88 22M12 80L26 56 38 80 50 56 62 80 74 56 88 80"/>'],
+["founding","Founding",13,"Usual form. Eren's final form is vastly larger","The source of every other Titan, and the only one able to command them all.",[["Command by scream","Creates and controls mindless Titans."],["Rewrites people","Alters the memories and bodies of Subjects of Ymir."],["The Rumbling","Wakes and leads the Colossal Titans inside the Walls."],["The Paths","Reaches every Subject of Ymir across distance and time."]],["Full power needs royal blood, or contact with a Titan who has it","Royal carriers are bound by Karl Fritz's vow to renounce war"],[["Ymir Fritz","The first Titan"],["Karl Fritz","The king who raised the Walls"],["Uri Reiss","Ruled behind the throne"],["Frieda Reiss","Uri's niece"],["Grisha Yeager","Took it from Frieda"],["Eren Yeager","Inherited it from his father"]],'<circle cx="50" cy="50" r="12"/><path d="M50 30V6M63 35L79 17M70 47L94 43M67 60L88 72M57 69L65 92M43 69L35 92M33 60L12 72M30 47L6 43M37 35L21 17"/>'],
+["female","Female",14,"","An all-rounder that borrows a little from several others.",[["Selective hardening","Armours fists, shins or nape at the moment of impact."],["Calling scream","Draws nearby mindless Titans to it."],["Stamina and agility","Runs long distances and suits a trained martial artist."],["Crystal shell","Annie sealed herself in hardened crystal for four years."]],["Hardening covers only part of the body at a time","The scream cannot direct the Titans it attracts"],[["Annie Leonhart","Marley's Warrior, undercover in the Military Police"]],'<path d="M50 6L80 34 68 88H32L20 34ZM20 34H80M50 6L38 34 50 88 62 34Z"/>'],
+["attack","Attack",15,"","It has always pushed forward in search of freedom, whoever carried it.",[["Future memories","Can see memories of carriers who come after it."],["Close combat","Strong and quick, with no reliance on range."],["Determination","Its carriers share a refusal to submit."],["Learned hardening","Eren gained this from a serum, not from the Titan itself."]],["No natural armour or ranged attack","What it sees of the future depends on what a later carrier shows"],[["Eren Kruger","The spy known as the Owl"],["Grisha Yeager","Doctor and Restorationist"],["Eren Yeager","Survey Corps soldier"]],'<path d="M12 88L72 28M44 22H78V56M12 60L34 38M40 88L62 66"/>'],
+["armored","Armored",15,"","A living battering ram, covered from head to foot in hardened plates.",[["Full-body armour","Shrugs off blades and ordinary cannon fire."],["Charge","Broke through the inner gate of Wall Maria."],["Shed plates","Drops armour from its legs to run faster."],["Moves the mind","Reiner shifted his consciousness out of his head to survive a killing blow."]],["Gaps at the joints, above all behind the knees","Thunder Spears and modern anti-Titan guns pierce the plates"],[["Reiner Braun","Marley's Warrior and Vice-Captain"]],'<path d="M50 8L84 22V50Q80 78 50 93Q20 78 16 50V22ZM16 38L50 50 84 38M20 62L50 74 80 62M50 8V93"/>'],
+["hammer","War Hammer",15,"","It builds its weapons out of nothing, and its carrier need not be inside it.",[["Creates structures","Shapes hardened flesh into hammers, spikes, crossbows and blades."],["Remote body","Can be run from a distance through a cord of flesh."],["Crystal cocoon","Shields the carrier, who is hidden away from the nape."]],["The cord leads straight back to the carrier","Heavy building drains stamina","A Jaw Titan can crack the crystal"],[["Lara Tybur","Guardian of the Tybur family's secret"],["Eren Yeager","Took it during the raid on Liberio"]],'<path d="M24 12H76V42H24ZM45 42V92H55V42M34 12V42M66 12V42"/>'],
+["beast","Beast",17,"","Takes on animal features, and no two carriers look quite the same.",[["Animal traits","Ksaver's resembled a ram, Zeke's an ape."],["Deadly throws","Zeke's long arms hurl crushed rock like cannon shot."],["Royal scream","Zeke alone could turn people dosed with his spinal fluid, then command them."],["Partial hardening","Can protect itself at key moments."]],["Slower up close, as Levi showed twice","Its strongest powers came from Zeke's royal blood, not the Titan"],[["Tom Ksaver","Titan researcher and Zeke's mentor"],["Zeke Yeager","Warrior Chief of royal descent"]],'<path d="M10 88Q18 22 74 24M14 66Q26 44 44 38"/><path d="M74 12L90 18 92 34 78 40 66 30Z"/><path d="M58 56L66 60 63 69 54 67ZM78 54L85 57 83 64 76 63Z"/>'],
+["colossal","Colossal",60,"","Less a fighter than a disaster, with sheer size and heat as its weapons.",[["Explosive arrival","The change itself can level a district, and its force can be controlled."],["Burning steam","Blasts out heat that keeps attackers away."],["Immense strength","One kick opened the outer gate of Wall Maria."]],["Very slow","Steam burns away its own flesh","Tires quickly and is hard to use near allies"],[["Bertholdt Hoover","Marley's Warrior"],["Armin Arlert","Revived by inheriting it in Shiganshina"]],'<path d="M22 92Q6 70 24 54T22 12M50 92Q34 70 52 54T50 8M78 92Q62 70 80 54T78 12"/>']];
+const $=i=>document.getElementById(i);
+$('sky').innerHTML=T.map(t=>`<a href="#${t[0]}" aria-label="${t[1]} Titan, ${t[2]} metres"><b>${t[2]} m</b><i style="height:${t[2]/60*92}%"></i></a>`).join('');
+$('names').innerHTML=T.map(t=>`<span>${t[1]}</span>`).join('');
+$('list').innerHTML=T.map(t=>`<section class="band t" id="${t[0]}"><div class="side"><svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${t[8]}</svg><div class="h">${t[2]} m${t[3]?`<small>${t[3]}</small>`:''}</div></div><div><h2>${t[1]} Titan</h2><p class="lead">${t[4]}</p><div class="two"><div><h3>Abilities</h3><ul>${t[5].map(a=>`<li><b>${a[0]}</b>${a[1]}</li>`).join('')}</ul></div><div><h3>Limits</h3><ul>${t[6].map(a=>`<li>${a}</li>`).join('')}</ul></div></div><div class="line"><h3>${t[7].length>1?'Carriers, in order':'Known carrier'}</h3><ol>${t[7].map(p=>`<li data-n="${p[0]}"><b>${p[0]}</b>${p[1]}</li>`).join('')}</ol></div></div></section>`).join('');
+const names=[...new Set(T.flatMap(t=>t[7].map(p=>p[0])))].sort();
+$('people').innerHTML=names.map(n=>`<button type="button" aria-pressed="false">${n}</button>`).join('');
+const secs=[...document.querySelectorAll('.t')],btns=[...document.querySelectorAll('#people button')];
+const run=()=>{const raw=$('q').value.trim(),q=raw.toLowerCase(),exact=names.find(n=>n.toLowerCase()===q);let hit=[];
+secs.forEach((s,i)=>{const cs=[...s.querySelectorAll('[data-n]')],ok=!q||(exact?cs.some(c=>c.dataset.n===exact):s.textContent.toLowerCase().includes(q));s.hidden=!ok;if(ok)hit.push(T[i][1]);cs.forEach(c=>c.classList.toggle('on',!!q&&(exact?c.dataset.n===exact:c.dataset.n.toLowerCase().includes(q))))});
+btns.forEach(b=>b.setAttribute('aria-pressed',b.textContent===exact));
+$('count').textContent=!q?`${names.length} named carriers across nine Titans. Showing all.`:hit.length?`Showing ${hit.join(', ')} below.`:'No match. Try a shorter word.'};
+$('q').addEventListener('input',run);
+$('people').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('q').value=b.getAttribute('aria-pressed')==='true'?'':b.textContent;run()});
+$('sky').addEventListener('click',()=>{$('q').value='';run()});run();
+}</script></body></html>
