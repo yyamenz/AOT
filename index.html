@@ -75,4 +75,21 @@ $('sky').addEventListener('click',()=>{$('q').value='';run()});run();
 $('topBtn').onclick=()=>{
 window.scrollTo({top:0,behavior:'smooth'});
 };
-}</script></body></html>
+const facts=[
+  "The Cart Titan can stay transformed for months at a time.",
+  "The Jaw Titan is the smallest of the nine, but one of the fastest.",
+  "The Founding Titan can control every other Titan.",
+  "The Female Titan can harden parts of its body like its fists and nape.",
+  "The Armored Titan broke through the inner gate of Wall Maria.",
+  "No carrier outlives Ymir Fritz's reign, so every holder has 13 years to live.",
+  "The Colossal Titan is the tallest of the nine at 60 metres."
+];
+
+$('factBtn').onclick=()=>{
+  $('factText').textContent=facts[Math.floor(Math.random()*facts.length)];
+};
+
+}
+
+
+</script></body></html>
