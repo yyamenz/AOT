@@ -1,12 +1,14 @@
 <!DOCTYPE html>
-<html lang="en"><head>
+<html lang="en">
+  <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 
 <link rel="stylesheet" href="style.css">
-<title>The Nine Titans</title>
+<title> Atack on titain  | The Nine Titans</title>
 <meta name="claude:search" content="A fan guide to the nine Titan powers in Attack on Titan: every named carrier, what each power does, its height and its limits. Visitors compare heights on a stone skyline, jump to a Titan, or search by carrier name or ability. Dark oxblood and ash design with blackletter titles and original stone and lightning artwork.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@500;700&display=swap">
-</head><body>
+</head>
+<body>
 
 <header class="hero">
 <svg viewBox="0 0 1200 700" preserveAspectRatio="xMaxYMin slice" aria-hidden="true">
@@ -14,12 +16,11 @@
 <path d="M0 520L180 440 330 500 520 410 700 490 910 420 1200 500V700H0Z" fill="#48130f" opacity=".7"/>
 <g class="bolt"><path d="M905 0L925 85 890 120 935 210 912 250 958 345 948 262 972 232 930 140 958 100 935 0Z" fill="#ffe7a0"/><path d="M932 205L850 270 862 300 800 372 848 292 835 268ZM955 102L1040 150 1030 178 1100 250 1048 172 1056 145Z" fill="#ffd27a"/></g>
 </svg>
-<div class="say"><h1>The Nine Titans</h1><p>One power, split nine ways and carried by people for almost 2,000 years. Here is each Attack on Titan shifter: who held it, what it does and how it can be beaten.</p><p style="margin-top:10px;color:var(--bolt);font-weight:700">Full spoilers, including the ending.</p></div>
-<nav class="sky" id="sky" aria-label="Titans by height"></nav>
+Discover the Nine Titans, the legendary powers that shaped the world of Attack on Titan. Explore their abilities, weaknesses, transformations, and the people who inherited them throughout history.<nav class="sky" id="sky" aria-label="Titans by height"></nav>
 <div class="ground"><div class="names" id="names" aria-hidden="true"></div><p class="scale">Stones are drawn to scale by height in metres. Select one to read about that Titan.</p></div>
 </header>
 
-<section class="band rules"><h2>What every carrier lives with</h2><dl>
+<section class="band rules"><h2>the abilites of the shifters</h2><dl>
 <div><dt>13 years to live</dt><dd>No carrier outlives Ymir Fritz's reign. The count starts on the day they inherit.</dd></div>
 <div><dt>Passed on by being eaten</dt><dd>A mindless Titan that consumes a carrier's spinal fluid turns human again and takes the power.</dd></div>
 <div><dt>Never truly lost</dt><dd>If a carrier dies uneaten, the power reappears in a newborn Subject of Ymir.</dd></div>
@@ -28,15 +29,24 @@
 <div><dt>Inherited memory</dt><dd>Fragments of earlier carriers' lives can surface in whoever holds the power next.</dd></div>
 </dl></section>
 
-<section class="band find"><h2>Find a carrier</h2><label for="q">Search a name, Titan or ability</label><input id="q" type="search" autocomplete="off" placeholder="Try Eren, steam or hardening"><div id="people"></div><p id="count" role="status"></p></section>
+<section class="band find"><h2>Explore the Titan Inheritors</h2><label for="q">Search a name, Titan or ability</label><input id="q" type="search" autocomplete="off" placeholder="Try Eren, steam or hardening"><div id="people"></div><p id="count" role="status"></p></section>
 <main id="list"></main>
+<section class="band extra">
+<h2>Titan Gallery</h2>
+<div id="galleryGrid" class="gallery-grid"></div>
+</section>
+<section class="band extra">
+<h2>Random Titan Facts</h2>
+<p id="factText">dicover something about the nine Titans!</p>
+<button class="feature-btn" id="factBtn">discover a Random Fact</button>
+</section>
 
-<section class="band end"><h2>Three people held more than one</h2><ol>
+<section class="band end"><h2>The Holders of Multiple Titan Powers</h2><ol>
 <li><b>Ymir Fritz</b><p>The first Titan held the whole power before it was divided. After her death it split, and in time became nine.</p></li>
 <li><b>Grisha Yeager</b><p>Took the Attack Titan from Eren Kruger, then the Founding Titan from Frieda Reiss. He gave both to his son.</p></li>
 <li><b>Eren Yeager</b><p>Attack and Founding from his father, then the War Hammer in Liberio. His death ends the Rumbling, and the power of the Titans leaves the world with it.</p></li></ol></section>
 <footer class="band"><p>An unofficial fan guide. Attack on Titan was created by Hajime Isayama. The artwork here is original and is not taken from the series.</p><p>Only named carriers are listed. Most powers also had earlier holders the story never names.</p><p><a href="#sky">Back to the skyline</a></p></footer>
-
+<button id="topBtn">Back to Top ↑</button>
 <script>{
 const T=[
 ["cart","Cart",4,"","Built for endurance, not duels. It keeps an army moving.",[["Long transformation","Can stay in Titan form for months at a time."],["Four-legged speed","Quick and agile over distance."],["Living gun platform","Carries cargo, armour and crewed machine guns."],["Clear speech","Its carrier can talk while transformed."]],["Weak in close combat without its equipment","Long stretches on all fours make walking upright feel strange afterwards"],[["Pieck Finger","Marley's Warrior and sharpest tactician"]],'<path d="M15 55H85V30H15ZM15 42H85M38 30V55M62 30V55"/><circle cx="30" cy="70" r="11"/><circle cx="70" cy="70" r="11"/>'],
@@ -62,4 +72,7 @@ $('count').textContent=!q?`${names.length} named carriers across nine Titans. Sh
 $('q').addEventListener('input',run);
 $('people').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;$('q').value=b.getAttribute('aria-pressed')==='true'?'':b.textContent;run()});
 $('sky').addEventListener('click',()=>{$('q').value='';run()});run();
+$('topBtn').onclick=()=>{
+window.scrollTo({top:0,behavior:'smooth'});
+};
 }</script></body></html>
