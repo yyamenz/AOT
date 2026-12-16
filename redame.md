@@ -11,5 +11,5 @@ A website about the 9 titans from ‘Attack on Titan’ anime and their abilitie
 ## My features
 
 - I added a new section that displays the Nine Titans in the form of cards; each card will feature an illustration of the Titan, its name, its height, and a brief description.
-- 
-- 
+- I added a button called Discover a Random Fact ,as it pressed it shows vairbable information about a random titan
+- I added A button appears at the bottom of the site; when the user clicks it, it smoothly scrolls them back to the top of the page.
